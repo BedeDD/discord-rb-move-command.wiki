@@ -1,3 +1,4 @@
+**English Version see below!**
 # Deutsche Version
 Hier die Anleitung zur Nutzung im Discord:
 
